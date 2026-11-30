@@ -30,4 +30,4 @@ jobs:
         distribution: 'zulu'
     - uses: gradle/actions/setup-gradle@v6
     - name: Build and test with Gradle Wrapper
-      run: ./gradlew build
+      run: bash ./gradlew build
